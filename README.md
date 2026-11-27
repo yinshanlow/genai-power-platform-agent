@@ -9,7 +9,7 @@ Copilot Studio in a real enterprise rollout."**
 
 **Why this project exists:** this is the second of two portfolio projects built for
 Data & AI Presales / Solutions Engineer applications. The first
-([`sg-data-ai-demo`](../sg-data-ai-demo)) covers the SQL/Python/ML/dashboard baseline
+([`sg-data-ai-demo`](https://github.com/yinshanlow/sg-data-ai-demo)) covers the SQL/Python/ML/dashboard baseline
 that's foundational to that role. This one targets a faster-growing, complementary
 skillset: GenAI/LLM capability combined with Microsoft Copilot/Power Platform
 integration — a combination that's rare precisely because most candidates have one
