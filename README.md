@@ -65,9 +65,9 @@ sequenceDiagram
 ## The business narrative
 
 > Meridian Holdings (fictional) is a mid-size company with HR/IT teams that field the
-> same repetitive policy questions every day — leave balances, expense deadlines, IT
+> same repetitive policy questions every day: leave balances, expense deadlines, IT
 > equipment requests. This assistant answers them instantly from the company's actual
-> policy documents, with citations, instead of routing every question to a human — and
+> policy documents, with citations, instead of routing every question to a human, and
 > it says "I don't know" instead of guessing when a question falls outside what the
 > policies actually cover.
 

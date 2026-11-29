@@ -8,7 +8,7 @@ Copilot Studio delivery experience at Teleperformance) is to show the *last mile
 lot of GenAI portfolio projects skip: **how does a RAG service actually reach an
 end-user inside the tools a real enterprise already uses (Teams, Copilot Studio)?**
 
-This folder documents that integration. It is **not a deployed flow** — the candidate
+This folder documents that integration. It is **not a deployed flow**; the candidate
 does not currently have access to a licensed Power Platform environment to export a
 real flow package from. Instead, [`rag_flow_definition.json`](rag_flow_definition.json)
 is a hand-written Workflow Definition Language document in the same shape Power Automate
@@ -46,7 +46,7 @@ sequenceDiagram
    employee's question as an entity, then calls this same flow as a Power Automate
    action from within the topic, and renders the returned answer + citations back into
    the Copilot Studio conversation. This is a straightforward swap of the trigger block
-   in `rag_flow_definition.json` — the `Call_RAG_service` → `Parse_RAG_response` →
+   in `rag_flow_definition.json`; the `Call_RAG_service` → `Parse_RAG_response` →
    `Build_adaptive_card` chain is unchanged either way, since it doesn't care where the
    question text came from.
 
@@ -67,17 +67,17 @@ curl -s -X POST http://localhost:8000/ask \
 ```
 
 In a real deployment, `ragServiceBaseUrl` (a parameter in the flow definition) would
-point at wherever this FastAPI service is actually hosted — e.g. an Azure Container
-App, App Service, or an internal Kubernetes service — instead of `localhost`.
+point at wherever this FastAPI service is actually hosted (e.g. an Azure Container
+App, App Service, or an internal Kubernetes service) instead of `localhost`.
 
 ## Honest gaps in this stub
 
-- The `shared_teams` connection references in the JSON are placeholders — a real flow
+- The `shared_teams` connection references in the JSON are placeholders; a real flow
   needs an actual Teams connector authorized against a tenant, which requires a
   licensed Microsoft 365/Power Platform environment this project doesn't have access to.
 - Authentication between the flow and the FastAPI service is not modeled here (no API
   key/OAuth on the `Call_RAG_service` action). A production version would put this
   service behind Azure API Management or add a shared-secret header, not expose it
   unauthenticated.
-- This has not been imported into an actual Power Automate designer and validated —
+- This has not been imported into an actual Power Automate designer and validated;
   it's a faithful, hand-written approximation of the schema, not a tested export.
